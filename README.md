@@ -2,7 +2,7 @@
 
 Projeto desenvolvido como desafio final do bootcamp **Santander - Cibersegurança do Zero à Prática**, da DIO.
 
-O objetivo foi evoluir o [DIO Agent](https://github.com/digitalinnovationone/dio-agent), criando uma especialização voltada à análise de vulnerabilidades e à orientação de boas práticas de segurança.
+O objetivo foi evoluir o DIO Agent, criando uma especialização voltada à análise de vulnerabilidades e à orientação de boas práticas de segurança.
 
 Por meio da criação de uma nova skill, um arquivo de conhecimento e ajustes na persona do agente, o projeto busca transformar o DIO Agent em um mentor de cibersegurança capaz de compreender o contexto, identificar vulnerabilidades, avaliar riscos e orientar medidas de correção.
 
